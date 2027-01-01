@@ -1,5 +1,9 @@
-# Vetted
-
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="static/vetted-logo-dark.svg">
+    <img src="static/vetted-logo-light.svg" alt="Vetted" width="320">
+  </picture>
+</h1>
 News that an Editor picked, a Writer wrote and a Reviewer checked. It runs on
 your own computer with Ollama and sends one Telegram message per story.
 

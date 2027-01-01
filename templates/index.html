@@ -5,14 +5,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Vetted</title>
-  <link rel="icon"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 9l4 4 8-10' fill='none' stroke='%231d6b52' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='static/vetted-icon.svg') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 
 <body data-timezone="{{ timezone }}">
-  <header class="top">
-    <h1>Vetted</h1>
+ <header class="top" style="align-items: center">
+  <h1>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="{{ url_for('static', filename='vetted-logo-dark.svg') }}">
+      <img src="{{ url_for('static', filename='vetted-logo-light.svg') }}" alt="Vetted" height="44" style="display: block">
+    </picture>
+  </h1>
     <ul id="status" class="status" aria-label="Connections">
       <li>Checking Ollama and Telegram</li>
     </ul>
